@@ -1,45 +1,49 @@
 BITÁCORA OPERATIVA - CLASE 39
 Logs, Git e IA responsable
 
-Nombre:
-Fecha:
+Nombre:LUIS QUINTANA AVILA
+Fecha:13/06/2026
 Entorno: GitHub Codespaces
 
 1. ¿Qué es un log?
-Respuesta:
+Respuesta:Es un registro que guarda eventos y acciones que ocurren en un sistema o programa.
 
 2. ¿Por qué un log ayuda a diagnosticar?
-Respuesta:
+Respuesta:Porque permite identificar errores y entender qué ocurrió.
 
 3. ¿Qué diferencia hay entre INFO, WARN y ERROR?
-Respuesta:
+Respuesta:INFO informa eventos normales, WARN advierte posibles problemas y ERROR indica fallas que requieren atención.
 
 4. ¿Qué log observé en la práctica?
-Respuesta:
+Respuesta:Observé registros de ejecución y mensajes de error de una aplicación en Node.js.
 
 5. ¿Qué significa el error observado?
-Respuesta:
+Respuesta:Que ocurrió un problema en la ejecución del programa y debía revisarse para corregirlo.
 
 6. ¿Qué información sensible no debo compartir en logs?
-Respuesta:
+Respuesta:Contraseñas, tokens, claves de acceso y datos personales.
 
 7. ¿Qué comando de Git usé para revisar cambios?
-Respuesta:
+Respuesta:git status
 
 8. ¿Qué mensaje de commit usé?
-Respuesta:
+Respuesta: "Clase 39 logs git e IA responsable"
 
 9. ¿Qué consulta segura hice a IA?
-Respuesta:
+Respuesta: Estoy ejecutando una aplicación Node.js y aparece este error:
+
+ERROR: No se encontró TELEGRAM_BOT_TOKEN.
+
+No estoy pegando mi token real. Explícame qué puede significar este error y qué pasos debería revisar.
 
 10. ¿Qué información oculté antes de consultar a IA?
-Respuesta:
+Respuesta: Tokens, credenciales, claves y datos privados.
 
 11. ¿Qué respondió la IA?
-Respuesta:
+Respuesta: Explicó la posible causa del error y sugirió cómo solucionarlo.
 
 12. ¿Cómo validé la respuesta?
-Respuesta:
+Respuesta: Probando la solución en el código y verificando el resultado.
 
 13. ¿Qué aprendí sobre trazabilidad?
-Respuesta:
+Respuesta: Que los logs ayudan a seguir el historial de eventos y facilitan encontrar errores o problemas.
