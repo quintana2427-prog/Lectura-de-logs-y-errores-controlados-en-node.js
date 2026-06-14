@@ -1,0 +1,45 @@
+BITÁCORA OPERATIVA - CLASE 39
+Logs, Git e IA responsable
+
+Nombre:
+Fecha:
+Entorno: GitHub Codespaces
+
+1. ¿Qué es un log?
+Respuesta:
+
+2. ¿Por qué un log ayuda a diagnosticar?
+Respuesta:
+
+3. ¿Qué diferencia hay entre INFO, WARN y ERROR?
+Respuesta:
+
+4. ¿Qué log observé en la práctica?
+Respuesta:
+
+5. ¿Qué significa el error observado?
+Respuesta:
+
+6. ¿Qué información sensible no debo compartir en logs?
+Respuesta:
+
+7. ¿Qué comando de Git usé para revisar cambios?
+Respuesta:
+
+8. ¿Qué mensaje de commit usé?
+Respuesta:
+
+9. ¿Qué consulta segura hice a IA?
+Respuesta:
+
+10. ¿Qué información oculté antes de consultar a IA?
+Respuesta:
+
+11. ¿Qué respondió la IA?
+Respuesta:
+
+12. ¿Cómo validé la respuesta?
+Respuesta:
+
+13. ¿Qué aprendí sobre trazabilidad?
+Respuesta:
